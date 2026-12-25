@@ -1,4 +1,4 @@
-# .github
+# Maetek Technologies
 
 Organization-wide configuration and community health files for
 [Maetek Technologies](https://github.com/Maetek-Technologies) repositories.
